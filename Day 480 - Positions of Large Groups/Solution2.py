@@ -1,0 +1,23 @@
+# Approach : Two Pointers
+
+class SolutionTwoPointers:
+
+    def largeGroupPositions(self, s: str) -> list[list[int]]:
+
+        result = []
+        i = 0
+        n = len(s)
+
+        while i < n:
+
+            j = i
+
+            while j < n and s[i] == s[j]:
+                j += 1
+
+            if j - i >= 3:
+                result.append([i, j - 1])
+
+            i = j
+
+        return result
