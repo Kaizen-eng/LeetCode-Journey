@@ -1,14 +1,16 @@
 # 🐰 LeetCode Day 502 — 2586. Count the Number of Vowel Strings in Range
 
-\<p align="center">
-\<img src="[https://img.shields.io/badge/LeetCode-2586-orange?style=for-the-badge&logo=leetcode](https://img.shields.io/badge/LeetCode-2586-orange?style=for-the-badge\&logo=leetcode)" />   
-\<img src="[https://img.shields.io/badge/Difficulty-Easy-brightgreen?style=for-the-badge](https://img.shields.io/badge/Difficulty-Easy-brightgreen?style=for-the-badge)" />   
-\<img src="[https://img.shields.io/badge/Topic-Strings-blue?style=for-the-badge](https://img.shields.io/badge/Topic-Strings-blue?style=for-the-badge)" />   
-\<img src="[https://img.shields.io/badge/Topic-Arrays-purple?style=for-the-badge](https://img.shields.io/badge/Topic-Arrays-purple?style=for-the-badge)" />   
-\<img src="[https://img.shields.io/badge/Day-502-ff69b4?style=for-the-badge](https://img.shields.io/badge/Day-502-ff69b4?style=for-the-badge)" /> \</p>
-\<p align="center">   
+<p align="center">
+  <img src="https://img.shields.io/badge/LeetCode-2586-orange?style=for-the-badge&logo=leetcode" />
+  <img src="https://img.shields.io/badge/Difficulty-Easy-brightgreen?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Topic-Strings-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Topic-Arrays-purple?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Day-502-ff69b4?style=for-the-badge" />
+</p>
 
-\<b>502 Days of Consistency. One Problem at a Time. 🚀\</b> \</p>
+<p align="center">
+  <b>502 Days of Consistency. One Problem at a Time. 🚀</b>
+</p>
 
 ---
 
