@@ -1,14 +1,13 @@
 # 🚀 LeetCode Day 505 — 2815. Max Pair Sum in an Array
 
-\<p align="center">
-      \<img src="[https://img.shields.io/badge/LeetCode-2815-orange?style=for-the-badge&logo=leetcode](https://img.shields.io/badge/LeetCode-2815-orange?style=for-the-badge\&logo=leetcode)" />
-      \<img src="[https://img.shields.io/badge/Day-505-purple?style=for-the-badge](https://img.shields.io/badge/Day-505-purple?style=for-the-badge)" />
-      \<img src="[https://img.shields.io/badge/Difficulty-Easy-brightgreen?style=for-the-badge](https://img.shields.io/badge/Difficulty-Easy-brightgreen?style=for-the-badge)" />
-      \<img src="[https://img.shields.io/badge/Topic-Greedy-blue?style=for-the-badge](https://img.shields.io/badge/Topic-Greedy-blue?style=for-the-badge)" />
-      \<img src="[https://img.shields.io/badge/Topic-Array-informational?style=for-the-badge](https://img.shields.io/badge/Topic-Array-informational?style=for-the-badge)" />
-      \<img src="[https://img.shields.io/badge/Topic-Digit%20Manipulation-orange?style=for-the-badge](https://img.shields.io/badge/Topic-Digit%20Manipulation-orange?style=for-the-badge)" /> 
-\</p>
-
+<p align="center">
+  <img src="https://img.shields.io/badge/LeetCode-2815-orange?style=for-the-badge&logo=leetcode" />
+  <img src="https://img.shields.io/badge/Day-505-purple?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Difficulty-Easy-brightgreen?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Topic-Greedy-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Topic-Array-informational?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Topic-Digit%20Manipulation-orange?style=for-the-badge" />
+</p>
 ## 📌 Problem Statement
 
 Given an integer array `nums`, find the maximum sum of a pair of numbers such that the largest digit in both numbers is equal.
